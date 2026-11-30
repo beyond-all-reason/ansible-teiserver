@@ -4,3 +4,6 @@ zabbix_repo_url: "https://repo.zabbix.com/zabbix/7.4/release/debian/pool/main/z/
 kicker_github_users: []
 dex_local_user: false
 dex_static_clients: []
+steam_app_id: 2948540
+steam_api_key: ''
+steam_identity: 'teiserver'

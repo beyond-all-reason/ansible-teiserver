@@ -25,3 +25,5 @@ teiserver_smtp_password: '{{ vault_teiserver_smtp_password }}'
 dex_static_clients: '{{ vault_dex_static_clients }}'
 dex_teiserver_client_id: 'dex'
 dex_teiserver_client_secret: '{{ vault_dex_teiserver_client_secret }}'
+
+steam_api_key: '{{ vault_teiserver_steam_api_key }}'
