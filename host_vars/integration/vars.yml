@@ -26,3 +26,5 @@ teiserver_smtp_server: '{{ vault_teiserver_smtp_server }}'
 teiserver_smtp_port: '{{ vault_teiserver_smtp_port }}'
 teiserver_smtp_username: '{{ vault_teiserver_smtp_username }}'
 teiserver_smtp_password: '{{ vault_teiserver_smtp_password }}'
+
+steam_api_key: '{{ vault_teiserver_steam_api_key }}'
